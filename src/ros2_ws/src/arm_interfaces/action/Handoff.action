@@ -1,0 +1,14 @@
+# Goal
+int32 robot_id
+float64 target_x
+float64 target_y
+int32 source_arm_id
+int32 target_arm_id
+---
+# Result
+bool success
+string message
+---
+# Feedback
+float64 target_arm_distance_to_target
+string status

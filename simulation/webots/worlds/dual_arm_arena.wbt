@@ -1,0 +1,16 @@
+#VRML_SIM R2023b utf8
+WorldInfo {
+  info [
+    "Dual-Arm Cyber-Physical Observation & Tracking Arena"
+  ]
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation -0.5 0.5 0.7 1.8
+  position 0 -3 2.5
+}
+TexturedBackground {}
+TexturedBackgroundLight {}
+RectangleArena {
+  floorSize 2.0 1.2
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>arm_kinematics</name>
+  <version>0.1.0</version>
+  <description>Kinematic solvers and trajectory smoothing for observation arms</description>
+  <maintainer email="student@eng.pdn.ac.lk">UoP 3YP Team</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+</package>

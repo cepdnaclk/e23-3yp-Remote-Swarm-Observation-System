@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./src/backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - SECRET_KEY=temporary_dev_secret_key_change_in_production
+    restart: unless-stopped
+
+  vision-service:
+    build:
+      context: ./src/vision
+      dockerfile: Dockerfile
+    devices:
+      - "/dev/video0:/dev/video0"
+    environment:
+      - BACKEND_WS_URL=ws://backend:8000/ws/telemetry
+    depends_on:
+      - backend
+    restart: unless-stopped
